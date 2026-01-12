@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\hhsl12\\Desktop\\Unity_Plane\\HOKDemo\\HOKServer\\HOKServer\\HOKServer.csproj": {}
+    "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj": {}
   },
   "projects": {
-    "C:\\Users\\hhsl12\\Desktop\\Unity_Plane\\HOKDemo\\HOKServer\\HOKServer\\HOKServer.csproj": {
+    "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\hhsl12\\Desktop\\Unity_Plane\\HOKDemo\\HOKServer\\HOKServer\\HOKServer.csproj",
+        "projectUniqueName": "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
         "projectName": "HOKServer",
-        "projectPath": "C:\\Users\\hhsl12\\Desktop\\Unity_Plane\\HOKDemo\\HOKServer\\HOKServer\\HOKServer.csproj",
+        "projectPath": "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
         "packagesPath": "C:\\Users\\hhsl12\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\hhsl12\\Desktop\\Unity_Plane\\HOKDemo\\HOKServer\\HOKServer\\obj\\",
+        "outputPath": "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "F:\\vsStudio\\Shared_vs\\NuGetPackages"

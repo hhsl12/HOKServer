@@ -1,9 +1,0 @@
-{
-  "runtimeOptions": {
-    "additionalProbingPaths": [
-      "C:\\Users\\hhsl12\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\hhsl12\\.nuget\\packages",
-      "F:\\vsStudio\\Shared_vs\\NuGetPackages"
-    ]
-  }
-}

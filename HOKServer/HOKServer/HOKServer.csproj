@@ -5,9 +5,4 @@
     <TargetFramework>netcoreapp3.1</TargetFramework>
   </PropertyGroup>
 
-  <ItemGroup>
-    <Folder Include="00Common\02System\" />
-    <Folder Include="00Common\01Service\" />
-  </ItemGroup>
-
 </Project>

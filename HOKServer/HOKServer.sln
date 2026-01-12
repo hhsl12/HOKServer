@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36310.24 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HOKServer", "HOKServer\HOKServer.csproj", "{BA94C0F8-9A49-4098-877B-36DA7C5DFE87}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HOKServer", "HOKServer\HOKServer.csproj", "{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{BA94C0F8-9A49-4098-877B-36DA7C5DFE87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{BA94C0F8-9A49-4098-877B-36DA7C5DFE87}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{BA94C0F8-9A49-4098-877B-36DA7C5DFE87}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{BA94C0F8-9A49-4098-877B-36DA7C5DFE87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {3D18C472-C6A4-4706-985F-70CE6B3439CC}
+		SolutionGuid = {944C23F9-EDED-493F-8F98-34283810DEC5}
 	EndGlobalSection
 EndGlobal
