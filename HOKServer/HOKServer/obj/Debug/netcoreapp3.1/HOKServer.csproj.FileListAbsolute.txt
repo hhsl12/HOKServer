@@ -1,0 +1,13 @@
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\bin\Debug\netcoreapp3.1\HOKServer.exe
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\bin\Debug\netcoreapp3.1\HOKServer.deps.json
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\bin\Debug\netcoreapp3.1\HOKServer.runtimeconfig.json
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\bin\Debug\netcoreapp3.1\HOKServer.runtimeconfig.dev.json
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\bin\Debug\netcoreapp3.1\HOKServer.dll
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\bin\Debug\netcoreapp3.1\HOKServer.pdb
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\obj\Debug\netcoreapp3.1\HOKServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\obj\Debug\netcoreapp3.1\HOKServer.AssemblyInfoInputs.cache
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\obj\Debug\netcoreapp3.1\HOKServer.AssemblyInfo.cs
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\obj\Debug\netcoreapp3.1\HOKServer.csproj.CoreCompileInputs.cache
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\obj\Debug\netcoreapp3.1\HOKServer.dll
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\obj\Debug\netcoreapp3.1\HOKServer.pdb
+C:\Users\hhsl12\Desktop\Unity_Plane\HOKDemo\HOKServer\HOKServer\obj\Debug\netcoreapp3.1\HOKServer.genruntimeconfig.cache
