@@ -1,0 +1,30 @@
+[L]# 06:40:55--288  ThreadID:1 >> CacheSvc Init Done.
+[L]# 06:40:55--338  ThreadID:1 >> TimeSvc Init Done.
+[L]# 06:40:55--407  ThreadID:1 >> Server Start...
+[L]# 06:40:55--447  ThreadID:1 >> NetSvc Init Done.
+[L]# 06:40:55--456  ThreadID:1 >> LoginSys Init Done.
+[L]# 06:40:55--461  ThreadID:1 >> MatchSys Init Done.
+[L]# 06:40:55--462  ThreadID:1 >> RoomSys Init Done.
+[L]# 06:40:55--462  ThreadID:1 >> ServerRoot Init Done.
+[L]# 06:41:24--919  ThreadID:7 >> Client Online sid:1
+[L]# 06:41:25--002  ThreadID:4 >> RcvPack CMD:ReqLogin
+[L]# 06:41:26--086  ThreadID:4 >> RcvPack CMD:ReqMstch
+[L]# 06:41:26--885  ThreadID:7 >> Client Online sid:2
+[L]# 06:41:26--887  ThreadID:6 >> RcvPack CMD:ReqLogin
+[L]# 06:41:27--960  ThreadID:4 >> RcvPack CMD:ReqMstch
+[L]# 06:41:28--700  ThreadID:6 >> RcvPack CMD:SndConfirm
+[L]# 06:41:31--030  ThreadID:4 >> RcvPack CMD:SndConfirm
+[L]# 06:41:31--045  ThreadID:1 >> RoomID:1所有玩家确认完成进入英雄选择
+[L]# 06:41:32--312  ThreadID:4 >> RcvPack CMD:SndSelect
+[L]# 06:41:34--667  ThreadID:10 >> RcvPack CMD:SndSelect
+[L]# 06:41:34--682  ThreadID:1 >> RoomID1所有玩家选择英雄完成进入游戏加载
+[L]# 06:41:34--746  ThreadID:11 >> RcvPack CMD:SndLoadPrg
+[L]# 06:41:34--775  ThreadID:6 >> RcvPack CMD:SndLoadPrg
+[L]# 06:41:34--775  ThreadID:10 >> RcvPack CMD:SndLoadPrg
+[L]# 06:41:34--776  ThreadID:10 >> RcvPack CMD:SndLoadPrg
+[L]# 06:41:34--790  ThreadID:10 >> RcvPack CMD:SndLoadPrg
+[L]# 06:41:34--884  ThreadID:10 >> RcvPack CMD:SndLoadPrg
+[L]# 06:41:34--884  ThreadID:10 >> RcvPack CMD:ReqBattleStart
+[L]# 06:41:35--042  ThreadID:9 >> RcvPack CMD:SndLoadPrg
+[L]# 06:41:35--047  ThreadID:9 >> RcvPack CMD:ReqBattleStart
+[L]# 06:41:35--069  ThreadID:1 >> RoomID1 所有玩家加载完成进入战斗

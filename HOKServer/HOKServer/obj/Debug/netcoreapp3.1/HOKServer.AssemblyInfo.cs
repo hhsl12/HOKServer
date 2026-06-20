@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HOKServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d9aa4dce8a68a51d9837d16c21a80cfeba6085a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8528b23f7599663ed514fcf4d3f11397c5130134")]
 [assembly: System.Reflection.AssemblyProductAttribute("HOKServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HOKServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

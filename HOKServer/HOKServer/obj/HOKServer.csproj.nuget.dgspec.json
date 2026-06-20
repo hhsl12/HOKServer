@@ -1,24 +1,84 @@
 {
   "format": 1,
   "restore": {
-    "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj": {}
+    "F:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj": {}
   },
   "projects": {
-    "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj": {
+    "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
-        "projectName": "HOKServer",
-        "projectPath": "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
+        "projectUniqueName": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
+        "projectName": "HOKProtocol",
+        "projectPath": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
         "packagesPath": "C:\\Users\\hhsl12\\.nuget\\packages\\",
-        "outputPath": "F:\\GitHubDestop_h\\HOKServer\\HOKServer\\HOKServer\\obj\\",
+        "outputPath": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "F:\\vsStudio\\Shared_vs\\NuGetPackages"
-        ],
         "configFilePaths": [
           "C:\\Users\\hhsl12\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.0": {
+            "targetAlias": "netstandard2.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "netstandard2.0": {
+          "targetAlias": "netstandard2.0",
+          "dependencies": {
+            "NETStandard.Library": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
+        "projectName": "HOKServer",
+        "projectPath": "F:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
+        "packagesPath": "C:\\Users\\hhsl12\\.nuget\\packages\\",
+        "outputPath": "F:\\github\\HOKServer\\HOKServer\\HOKServer\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\hhsl12\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -31,7 +91,11 @@
         "frameworks": {
           "netcoreapp3.1": {
             "targetAlias": "netcoreapp3.1",
-            "projectReferences": {}
+            "projectReferences": {
+              "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj": {
+                "projectPath": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj"
+              }
+            }
           }
         },
         "warningProperties": {
@@ -65,7 +129,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\RuntimeIdentifierGraph.json"
         }
       }
     }

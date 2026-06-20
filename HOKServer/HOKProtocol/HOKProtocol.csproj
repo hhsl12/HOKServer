@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <BaseOutputPath>F:\github\HOKRes\HOKClient\Assets\Scripts\00Common\Libs\KCPNet</BaseOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="KCPNet">
+      <HintPath>C:\Users\hhsl12\Desktop\HOKLib\KCPNetLibs\KCPNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
