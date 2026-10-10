@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HOKProtocol")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8528b23f7599663ed514fcf4d3f11397c5130134")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+afe8a32b97c70bc43581feadf42bd4b31b3b18d9")]
 [assembly: System.Reflection.AssemblyProductAttribute("HOKProtocol")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HOKProtocol")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

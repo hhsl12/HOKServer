@@ -32,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
+      "projectUniqueName": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
       "projectName": "HOKServer",
-      "projectPath": "F:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
+      "projectPath": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
       "packagesPath": "C:\\Users\\hhsl12\\.nuget\\packages\\",
-      "outputPath": "F:\\github\\HOKServer\\HOKServer\\HOKServer\\obj\\",
+      "outputPath": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\hhsl12\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -53,8 +53,8 @@
         "netcoreapp3.1": {
           "targetAlias": "netcoreapp3.1",
           "projectReferences": {
-            "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj": {
-              "projectPath": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj"
+            "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj": {
+              "projectPath": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj"
             }
           }
         }
@@ -90,7 +90,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315\\RuntimeIdentifierGraph.json"
       }
     }
   }

@@ -18,3 +18,15 @@ F:\github\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.s
 F:\github\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProto.24928E7E.Up2Date
 F:\github\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.dll
 F:\github\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.pdb
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.csproj.AssemblyReference.cache
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.GeneratedMSBuildEditorConfig.editorconfig
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.AssemblyInfoInputs.cache
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.AssemblyInfo.cs
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.csproj.CoreCompileInputs.cache
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.sourcelink.json
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.dll
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProtocol.pdb
+E:\githubdemo\HOKRes\HOKClient\Assets\Scripts\00Common\Libs\KCPNet\Debug\Debug\netstandard2.0\HOKProtocol.deps.json
+E:\githubdemo\HOKRes\HOKClient\Assets\Scripts\00Common\Libs\KCPNet\Debug\Debug\netstandard2.0\HOKProtocol.dll
+E:\githubdemo\HOKRes\HOKClient\Assets\Scripts\00Common\Libs\KCPNet\Debug\Debug\netstandard2.0\HOKProtocol.pdb
+E:\githubdemo\HOKServer\HOKServer\HOKProtocol\obj\Debug\netstandard2.0\HOKProto.24928E7E.Up2Date

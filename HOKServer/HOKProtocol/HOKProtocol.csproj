@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+    <BaseOutputPath>E:\githubdemo\HOKRes\HOKClient\Assets\Scripts\00Common\Libs\KCPNet\Debug\</BaseOutputPath>
     <TargetFramework>netstandard2.0</TargetFramework>
-    <BaseOutputPath>F:\github\HOKRes\HOKClient\Assets\Scripts\00Common\Libs\KCPNet</BaseOutputPath>
   </PropertyGroup>
 
   <ItemGroup>

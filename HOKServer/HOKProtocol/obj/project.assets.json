@@ -185,11 +185,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
+      "projectUniqueName": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
       "projectName": "HOKProtocol",
-      "projectPath": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
+      "projectPath": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
       "packagesPath": "C:\\Users\\hhsl12\\.nuget\\packages\\",
-      "outputPath": "F:\\github\\HOKServer\\HOKServer\\HOKProtocol\\obj\\",
+      "outputPath": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\hhsl12\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -242,7 +242,7 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315\\RuntimeIdentifierGraph.json"
       }
     }
   }

@@ -11,6 +11,8 @@
           "HOKProtocol": "1.0.0",
           "Kcp": "2.0.0.0",
           "KCPNet": "1.0.0.0",
+          "PEMath": "1.0.0.0",
+          "PEPhysx": "1.0.0.0",
           "PETimer": "1.0.0.0",
           "PEUtils": "1.0.0.0"
         },
@@ -37,6 +39,22 @@
       "KCPNet/1.0.0.0": {
         "runtime": {
           "KCPNet.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PEMath/1.0.0.0": {
+        "runtime": {
+          "PEMath.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PEPhysx/1.0.0.0": {
+        "runtime": {
+          "PEPhysx.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -77,6 +95,16 @@
       "sha512": ""
     },
     "KCPNet/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PEMath/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PEPhysx/1.0.0.0": {
       "type": "reference",
       "serviceable": false,
       "sha512": ""

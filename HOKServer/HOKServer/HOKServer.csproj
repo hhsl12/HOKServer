@@ -11,16 +11,22 @@
 
   <ItemGroup>
     <Reference Include="Kcp">
-      <HintPath>C:\Users\hhsl12\Desktop\HOKLib\KCPNetLibs\Kcp.dll</HintPath>
+      <HintPath>C:\Users\hhsl12\Desktop\kcplib\KCPNetLibs\Kcp.dll</HintPath>
     </Reference>
     <Reference Include="KCPNet">
-      <HintPath>C:\Users\hhsl12\Desktop\HOKLib\KCPNetLibs\KCPNet.dll</HintPath>
+      <HintPath>C:\Users\hhsl12\Desktop\kcplib\KCPNetLibs\KCPNet.dll</HintPath>
+    </Reference>
+    <Reference Include="PEMath">
+      <HintPath>C:\Users\hhsl12\Desktop\kcplib\PEMath.dll</HintPath>
+    </Reference>
+    <Reference Include="PEPhysx">
+      <HintPath>C:\Users\hhsl12\Desktop\kcplib\PEPhysx.dll</HintPath>
     </Reference>
     <Reference Include="PETimer">
-      <HintPath>C:\Users\hhsl12\Desktop\HOKLib\PETimer.dll</HintPath>
+      <HintPath>C:\Users\hhsl12\Desktop\kcplib\PETimer.dll</HintPath>
     </Reference>
     <Reference Include="PEUtils">
-      <HintPath>C:\Users\hhsl12\Desktop\HOKLib\PEUtils.dll</HintPath>
+      <HintPath>C:\Users\hhsl12\Desktop\kcplib\PEUtils.dll</HintPath>
     </Reference>
   </ItemGroup>
 

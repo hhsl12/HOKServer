@@ -30,6 +30,9 @@ namespace HOKProtocol
 
         public ReqBattleStart reqBattleStart;
         public RspBattleStart rspBattleStart;
+
+        public SndOpKey sndOpkey;
+        public NtfOpKey ntfOpKey;
     }
 
     #region 登录相关
@@ -181,6 +184,20 @@ namespace HOKProtocol
     {
 
     }
+
+    [Serializable]
+    public class SndOpKey
+    {
+        public uint roomID;
+        public OpKey opKey;
+    }
+
+    [Serializable]
+    public class NtfOpKey
+    {
+        public uint frameID;
+        public List<OpKey> KeyLst;
+    }
     #endregion
 
     //错误码
@@ -215,7 +232,11 @@ namespace HOKProtocol
 
         //战斗
         ReqBattleStart = 12,
-        RspBattleStart = 13
+        RspBattleStart = 13,
+
+        //操作吗
+        SndOpKey = 100,
+        NtfOpKey = 101,
 
 
     }
