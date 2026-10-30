@@ -185,11 +185,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
+      "projectUniqueName": "E:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
       "projectName": "HOKProtocol",
-      "projectPath": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
+      "projectPath": "E:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
       "packagesPath": "C:\\Users\\hhsl12\\.nuget\\packages\\",
-      "outputPath": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\obj\\",
+      "outputPath": "E:\\github\\HOKServer\\HOKServer\\HOKProtocol\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\hhsl12\\AppData\\Roaming\\NuGet\\NuGet.Config",

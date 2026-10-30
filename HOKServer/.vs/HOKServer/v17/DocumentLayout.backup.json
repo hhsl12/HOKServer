@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "E:\\githubdemo\\HOKServer\\HOKServer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\00loginsys\\loginsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\00loginsys\\loginsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\00common\\serverroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\00common\\serverroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\01mathchsys\\matchsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\01mathchsys\\matchsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\02roomsys\\roomsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\roomsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\02roomsys\\pvproom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\pvproom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokprotocol\\hokmsg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|solutionrelative:hokprotocol\\hokmsg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokprotocol\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|solutionrelative:hokprotocol\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\00loginsys\\loginsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\00loginsys\\loginsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\01service\\00netsvc\\netsvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,16 +39,8 @@
       "RelativeMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|solutionrelative:hokprotocol\\opkey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokprotocol\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|solutionrelative:hokprotocol\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokprotocol\\hokprotocol.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{67A749FA-82B0-4E8F-AACE-00B2B1C835D0}|HOKProtocol\\HOKProtocol.csproj|solutionrelative:hokprotocol\\hokprotocol.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\00common\\serverroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\00common\\serverroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\00common\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,14 +70,6 @@
       "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\roomfsm\\roomstateload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\02roomsys\\pvproom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\pvproom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\02roomsys\\roomsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\roomsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\02roomsys\\roomfsm\\roomstatebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\roomfsm\\roomstatebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -86,10 +90,6 @@
       "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\roomfsm\\roomstateend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\01mathchsys\\matchsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\01mathchsys\\matchsys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|e:\\githubdemo\\hokserver\\hokserver\\hokserver\\02system\\02roomsys\\roomfsm\\roomstatefight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E10DF3B9-B01F-46B7-BED7-3272EF2A0D3F}|HOKServer\\HOKServer.csproj|solutionrelative:hokserver\\02system\\02roomsys\\roomfsm\\roomstatefight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -108,11 +108,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 17,
+          "SelectedChildIndex": 21,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "OpKey.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\OpKey.cs",
               "RelativeDocumentMoniker": "HOKProtocol\\OpKey.cs",
@@ -124,7 +124,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "Microsoft.Common.CurrentVersion.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Enterprise\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Enterprise\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
@@ -134,7 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "RoomStateLoad.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateLoad.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateLoad.cs",
@@ -158,7 +158,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "RoomStateEnd.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateEnd.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateEnd.cs",
@@ -170,7 +170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "RoomStateSelect.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateSelect.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateSelect.cs",
@@ -182,7 +182,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "RoomStateConfigrm.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateConfigrm.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateConfigrm.cs",
@@ -194,7 +194,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "RoomStateBase.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateBase.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\02RoomSys\\RoomFSM\\RoomStateBase.cs",
@@ -206,19 +206,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 3,
               "Title": "PVPRoom.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\PVPRoom.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\02RoomSys\\PVPRoom.cs",
               "ToolTip": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\PVPRoom.cs",
               "RelativeToolTip": "HOKServer\\02System\\02RoomSys\\PVPRoom.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAADgv0YAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-21T09:46:18.882Z"
+              "WhenOpened": "2026-03-21T09:46:18.882Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "NetSvc.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\01Service\\00NetSvc\\NetSvc.cs",
               "RelativeDocumentMoniker": "HOKServer\\01Service\\00NetSvc\\NetSvc.cs",
@@ -226,12 +227,11 @@
               "RelativeToolTip": "HOKServer\\01Service\\00NetSvc\\NetSvc.cs",
               "ViewState": "AgIAAEUAAAAAAAAAAAAYwFIAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-20T10:23:59.546Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-20T10:23:59.546Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "ServerSession.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\01Service\\00NetSvc\\ServerSession.cs",
               "RelativeDocumentMoniker": "HOKServer\\01Service\\00NetSvc\\ServerSession.cs",
@@ -243,7 +243,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "HOKProtocol",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj",
               "RelativeDocumentMoniker": "HOKProtocol\\HOKProtocol.csproj",
@@ -254,7 +254,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Config.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\Config.cs",
               "RelativeDocumentMoniker": "HOKProtocol\\Config.cs",
@@ -262,17 +262,18 @@
               "RelativeToolTip": "HOKProtocol\\Config.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAuwBIAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-17T08:29:06.712Z"
+              "WhenOpened": "2026-03-17T08:29:06.712Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "HOKMsg.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKMsg.cs",
               "RelativeDocumentMoniker": "HOKProtocol\\HOKMsg.cs",
               "ToolTip": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKProtocol\\HOKMsg.cs",
               "RelativeToolTip": "HOKProtocol\\HOKMsg.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAApwC4AAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAUwLAAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-17T08:28:25.277Z",
               "EditorCaption": ""
@@ -288,31 +289,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 2,
               "Title": "RoomSys.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\RoomSys.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\02RoomSys\\RoomSys.cs",
               "ToolTip": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\02RoomSys\\RoomSys.cs",
               "RelativeToolTip": "HOKServer\\02System\\02RoomSys\\RoomSys.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAawBwAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T11:08:55.867Z"
+              "WhenOpened": "2026-03-15T11:08:55.867Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 1,
               "Title": "MatchSys.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\01MathchSys\\MatchSys.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\01MathchSys\\MatchSys.cs",
               "ToolTip": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\01MathchSys\\MatchSys.cs",
               "RelativeToolTip": "HOKServer\\02System\\01MathchSys\\MatchSys.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAzwCcAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvyUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T11:07:38.384Z"
+              "WhenOpened": "2026-03-15T11:07:38.384Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "LoginSys.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\02System\\00LoginSys\\LoginSys.cs",
               "RelativeDocumentMoniker": "HOKServer\\02System\\00LoginSys\\LoginSys.cs",
@@ -325,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "SystemRoot.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\00Common\\SystemRoot.cs",
               "RelativeDocumentMoniker": "HOKServer\\00Common\\SystemRoot.cs",
@@ -337,7 +340,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "CacheSvc.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\01Service\\02CacheSvc\\CacheSvc.cs",
               "RelativeDocumentMoniker": "HOKServer\\01Service\\02CacheSvc\\CacheSvc.cs",
@@ -361,19 +364,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "ServerRoot.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\00Common\\ServerRoot.cs",
               "RelativeDocumentMoniker": "HOKServer\\00Common\\ServerRoot.cs",
               "ToolTip": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\00Common\\ServerRoot.cs",
               "RelativeToolTip": "HOKServer\\00Common\\ServerRoot.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAwBcAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAWwCwAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T10:44:25.597Z"
+              "WhenOpened": "2026-03-15T10:44:25.597Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Singleton.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\00Common\\Singleton.cs",
               "RelativeDocumentMoniker": "HOKServer\\00Common\\Singleton.cs",
@@ -385,7 +389,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "HOKServer.csproj",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
               "RelativeDocumentMoniker": "HOKServer\\HOKServer.csproj",
@@ -397,7 +401,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "ServerStart.cs",
               "DocumentMoniker": "E:\\githubdemo\\HOKServer\\HOKServer\\HOKServer\\00Common\\ServerStart.cs",
               "RelativeDocumentMoniker": "HOKServer\\00Common\\ServerStart.cs",
