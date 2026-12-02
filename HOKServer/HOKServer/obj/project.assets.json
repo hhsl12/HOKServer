@@ -27,19 +27,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\hhsl12\\.nuget\\packages\\": {}
+    "C:\\Users\\hhsl\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
+      "projectUniqueName": "D:\\githubdektop\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
       "projectName": "HOKServer",
-      "projectPath": "E:\\github\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
-      "packagesPath": "C:\\Users\\hhsl12\\.nuget\\packages\\",
-      "outputPath": "E:\\github\\HOKServer\\HOKServer\\HOKServer\\obj\\",
+      "projectPath": "D:\\githubdektop\\HOKServer\\HOKServer\\HOKServer\\HOKServer.csproj",
+      "packagesPath": "C:\\Users\\hhsl\\.nuget\\packages\\",
+      "outputPath": "D:\\githubdektop\\HOKServer\\HOKServer\\HOKServer\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\hhsl12\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\hhsl\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -53,8 +53,8 @@
         "netcoreapp3.1": {
           "targetAlias": "netcoreapp3.1",
           "projectReferences": {
-            "E:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj": {
-              "projectPath": "E:\\github\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj"
+            "D:\\githubdektop\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj": {
+              "projectPath": "D:\\githubdektop\\HOKServer\\HOKServer\\HOKProtocol\\HOKProtocol.csproj"
             }
           }
         }
@@ -90,7 +90,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.320\\RuntimeIdentifierGraph.json"
       }
     }
   }
